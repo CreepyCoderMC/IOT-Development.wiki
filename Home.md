@@ -11,6 +11,10 @@ Back-end developers also work with software stacks that include operating system
 
 As a developer, you don't have to settle for just frontend or backend; you can do both as a full-stack developer. They also create services, components and APIs that encapsulate business logic, solve specific business problems and access infrastructure such as databases, file servers, cloud services and more. They work with the full stack and it's the best of both worlds.
 
+Business logic is the programming that manages communication between an end user interface and a database. The main components of business logic are business rules and workflows. A business rule describes a specific procedure; a workflow consists of the tasks, procedural steps, required input and output information, and tools needed for each step of that procedure. Business logic describes the sequence of operations associated with data in a database to carry out the business rule.
+
+
+
 1. Which is Better: Framework or Library?
 
 Frameworks and libraries are essential in professional and productive programming, but at no means are they required. However, this begs the question of libraries vs frameworks, which is better? One is not superior to the other, nor can one be used in place of the other. However, a developer can choose which one to utilize based on the project's requirements. Consider the objectives of the project you're working on. What is the scope of your project, for example? This can help you narrow down your selections and eliminate libraries/frameworks that aren't appropriate for smaller projects. Overall, while both libraries and frameworks require a basic understanding of JavaScript, frameworks typically require more expertise and experience, making the learning curve for libraries a little easier.
