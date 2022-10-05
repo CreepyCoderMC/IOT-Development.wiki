@@ -11,9 +11,7 @@ Back-end developers also work with software stacks that include operating system
 
 As a developer, you don't have to settle for just frontend or backend; you can do both as a full-stack developer. They also create services, components and APIs that encapsulate business logic, solve specific business problems and access infrastructure such as databases, file servers, cloud services and more. They work with the full stack and it's the best of both worlds.
 
-Business logic is the programming that manages communication between an end user interface and a database. The main components of business logic are business rules and workflows. A business rule describes a specific procedure; a workflow consists of the tasks, procedural steps, required input and output information, and tools needed for each step of that procedure. Business logic describes the sequence of operations associated with data in a database to carry out the business rule.
-
-
+Business logic is the process of describing how you wish to apply standards to different situations. In software, that’s translated into business rules and algorithms that outline how software should handle information passed between other systems. In addition, business logic also covers any constraints around business operations. In programming, business logic typically gets turned into rules that output a binary, or a true or false condition. The logic dictates that something must happen when a piece of information meets certain requirements. You often see business logic at work within the sequence of steps in a workflow that outlines how information should flow through a system. Business logic is often called domain logic in programming since it controls how decision-making should happen within a program.
 
 1. Which is Better: Framework or Library?
 
