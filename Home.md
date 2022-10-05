@@ -2,6 +2,7 @@
 ##### By CreepCoderMC from @teamcoder
 
 JavaScript, as you might know, is ubiquitous in today’s software development world. Over the years lots of great frameworks and libraries has been made to 
-that is specifically for JavaScript that can be reused to save you lots of development time. Frameworks and libraries are both pieces of code authored by others to solve everyday problems. They are, nonetheless, distinct. 
+that is specifically for JavaScript that can be reused to save you lots of development time. Frameworks and libraries are both pieces of code authored by others to solve everyday problems. They are, nonetheless, distinct.
 
-It is the foundation of frontend web development and is the key ingredient in frameworks like ReactJS, Angular, and VueJS. It can also help create solid backends with platforms like Nodejs, runs desktop applications like Slack, Atom, and Spotify, and runs on mobile phones as Progressive Web Apps (PWAs).
+Libraries give developers predefined methods and classes to help them work faster and more efficiently. On the other hand, frameworks acts as a framework for developers to construct apps for specific platforms. The term "inversion of control" describes the technical distinction between a framework and a library. You have complete control over the application's flow when you use a library. You get to decide when and where you want to call the library. While when using a framework, the flow is controlled by the framework itself. It gives you various locations to plug in your code, but it only calls the code you've plugged in when it's needed.
+
