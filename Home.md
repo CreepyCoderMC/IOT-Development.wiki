@@ -3,6 +3,10 @@ By CreepCoderMC from @teamcoder
 
 ## Introduction
 
+There’s often some confusion about JavaScript and Java have almost nothing in common. To run Java programs, the code must be first compiled into an executable form. On the other hand, JavaScript was created to be interpreted at run time, making it much more dynamic. Every program is a set of instructions, whether it’s to add two numbers or send a request over the internet. Compilers and interpreters take human-readable code and convert it to computer-readable machine code.
+
+JavaScript didn’t exactly get off to the best start. It didn’t perform as well, and those developing in Java considered JavaScript more of a “UI glue” to be used mostly by designers and other non-engineers. But the reality is that having a “glue” language allowed the internet to really flourish. Programmers could react better to use events and compose interactive components. And due to that, JavaScript spread like wildfire and very quickly became the lingua franca of the web.
+
 JavaScript, as you might know, is ubiquitous in today’s software development world. Over the years lots of great frameworks and libraries has been made specifically for JavaScript that can be reused to save you lots of development time. Frameworks and libraries are both pieces of code authored by others to solve everyday problems. They are, nonetheless, distinct.
 
 Libraries give developers predefined methods and classes to help them work faster and more efficiently. On the other hand, frameworks acts as a framework for developers to construct apps for specific platforms. The term "inversion of control" describes the technical distinction between a framework and a library. You have complete control over the application's flow when you use a library. You get to decide when and where you want to call the library. While when using a framework, the flow is controlled by the framework itself. It gives you various locations to plug in your code, but it only calls the code you've plugged in when it's needed.
