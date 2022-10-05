@@ -1,5 +1,6 @@
 # JavaScript resource guild for complete IOT Development
-##### By CreepCoderMC from @teamcoder
+By CreepCoderMC from @teamcoder
+
 
 JavaScript, as you might know, is ubiquitous in today’s software development world. Over the years lots of great frameworks and libraries has been made specifically for JavaScript that can be reused to save you lots of development time. Frameworks and libraries are both pieces of code authored by others to solve everyday problems. They are, nonetheless, distinct.
 
