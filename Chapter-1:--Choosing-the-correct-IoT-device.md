@@ -14,3 +14,12 @@ The microprocessor is the computing element of a system. It takes a set of instr
 
 These elements form the core of a microprocessor. However, the microprocessor by itself is of no use. It needs to be connected with external memory and other peripherals in order to do anything. So meaning the physical development of an IoT device using a microprocess will be more complicated than a microcontrollers. But there are sometimes development boards available with some peripherals one can use.
 
+The core of how a microcontroller works is similar to a microprocessor. After all, a microcontroller contains a microprocessor at its heart. The major difference lies in the architecture and the additional components that are present.
+
+**Microcontrollers contain elements that interface with each other for the proper functioning of a device:**
+
+**Microprocessor**: We refer to the microprocessor that forms part of the microcontroller as the CPU of the system. This is where the computing takes place. However, even though the working remains the same, these microprocessing units are far inferior to the standalone microprocessors we’ve so far referred to.
+**Memory**: A microcontroller’s memory comprises program memory and data memory. The ROM is where the program is stored as instruction sets. RAM is the memory that’s used for storing any variables when the CPU is operational.
+**Timers & counters**: Timers and counters are used for all the clocking operations in the microcontroller. This includes functions such as pulse-width modulation, clock control, and frequency measurements.
+**Converters**: Analog-to-digital converters and digital-to-analog converters are used for converting the input and output signals in the microcontroller, respectively.
+
