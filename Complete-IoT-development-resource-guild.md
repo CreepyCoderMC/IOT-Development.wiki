@@ -8,6 +8,15 @@ IoT solutions are used to automate systems and streamline operations by providin
 
 ### What are IoT solutions used for?
 
+The Internet of Things (IoT) solutions have proven advantageous for almost every industry, facilitating the creation of new business, and boosting efficiency. The IoT solutions have helped connect devices, manage tasks, analyze opportunities, and transfer information in a secure way. They provide a safe environment to operate in and help achieve business growth. IoT’s origin and rapid evolution have brought into being a robust value chain of things, data, processes, and people. The aim is to create an ecosystem that combines various digital components to develop a seamless communication path between devices and people. It would ultimately ease operations on multiple levels.
+
+### How do IoT devices communicate with each other?
+
+When two IoT devices use the same protocol and the strength of their connection is strong enough to transmit data, the data collected by the devices’ can be communicated between them. From this, we can deduct that there are two components that influence how devices communicate with each other: network protocols, and connectivity technology. A protocol is the format or the rules that determine how data is transmitted between devices or systems in the same network. These rules relate to how data must be structured and how each side can send and receive it. Connectivity is the backbone of IoT solutions. Connectivity is the infrastructure that transmits data from one device to another and allows data to be accessed remotely and instantaneously via an application. Infrastructure refers to a system of computers, network devices, and sometimes cell towers that connect communication lines. These communication lines are how the data travels between devices and the application layer. Without connectivity, a transmission between devices, and between a device and a platform is not possible.
+
+
+
+
 ## Introduction
 
 There’s often some confusion about JavaScript and Java have almost nothing in common. To run Java programs, the code must be first compiled into an executable form. On the other hand, JavaScript was created to be interpreted at run time, making it much more dynamic. Every program is a set of instructions, whether it’s to add two numbers or send a request over the internet. Compilers and interpreters take human-readable code and convert it to computer-readable machine code. In a compiled language, the target machine directly translates the program. In an interpreted language, the source code is not directly translated by the target machine. Instead, a different program, called the interpreter, reads and executes the code.
