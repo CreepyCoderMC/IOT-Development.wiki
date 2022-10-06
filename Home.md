@@ -1,5 +1,7 @@
-# JavaScript resource guild for complete IOT Development
+# Complete IOT Development resource guild
 By CreepCoderMC from @teamcoder
+
+## Introduction
 
 ## Introduction
 
