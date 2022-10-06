@@ -1,7 +1,13 @@
-# Complete IOT Development resource guild
+# Complete IoT development resource guild
 By CreepCoderMC from @teamcoder
 
 ## Introduction
+
+The Internet of things (IoT) describes physical objects with sensors, switch gear, processing ability, software, and other technologies that connect and exchange data with other devices and systems over the Internet or other communications networks. Internet of things has been considered a misnomer because devices do not need to be connected to the public internet, they only need to be connected to a network and be individually addressable. Devices collect and manipulate the data about the state of a connected asset or the environment. The data can also be made available on a user interface so that devices and assets can be controlled or monitored remotely.
+
+IoT solutions are used to automate systems and streamline operations by providing access to information that can be analyzed and acted on. Automation and intelligence minimizes human error in business processes, increases efficiency and resource allocation, and provides valuable, accurate, and detailed insights into a company’s assets. These assets can include anything from aircon units to security systems, refrigerators, and tagged wild animals. An IoT solution is an integrated system of IoT devices, network connectivity, and an application. A IoT solution is typically used by businesses to solve problems or to create new value streams.
+
+### What are IoT solutions used for?
 
 ## Introduction
 
