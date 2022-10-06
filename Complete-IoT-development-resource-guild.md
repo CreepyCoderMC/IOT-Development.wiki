@@ -1,4 +1,3 @@
-# Complete IoT development resource guild
 By CreepCoderMC from @teamcoder
 
 ## Introduction
