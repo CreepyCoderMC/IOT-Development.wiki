@@ -6,9 +6,11 @@ IoT devices can be a microcontroller or a microprocessor. We often associate the
 
 The microprocessor is the computing element of a system. It takes a set of instructions stored in memory, executes it, and delivers the resulting outputs to peripheral or external devices. In other words, microprocessors just do the computing; they’re not responsible for any other operations you might associate with computers, including data transfer, data storage, visual output, audio output, and so on. 
 
-Microprocessors comprise three major elements:
+**Microprocessors comprise three major elements:**
 
 * **Arithmetic and logic unit (ALU)**: The ALU works out arithmetical operations like addition, multiplication, division, and subtraction. It also handles logical operations like “or”, “nor”, “and”, and so on. The ALU is where the nitty-gritty bits and bytes computing occurs.
 * **Register array**: The register array is used to store any temporary data that’s required by the ALU. In a way, the register array acts as close and fast-action flash memory for the ALU.
 * **Control unit**: Last, the control unit directs the flow of data in and out of the microprocessor as well as timing and control signals required by the elements within it.
+
+These elements form the core of a microprocessor. However, the microprocessor by itself is of no use. It needs to be connected with external memory and other peripherals in order to do anything. So meaning the physical development of an IoT device using a microprocess will be more complicated than a microcontrollers. But there are sometimes development boards available with some peripherals one can use.
 
